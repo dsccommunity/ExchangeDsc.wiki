@@ -1,6 +1,6 @@
 # Welcome to the xExchange wiki
 
-<sup>*xExchange v1.33.1-preview0001*</sup>
+<sup>*xExchange v1.34.0*</sup>
 
 Here you will find all the information you need to make use of the xExchange
 DSC resources in the latest release. This includes details of the resources
